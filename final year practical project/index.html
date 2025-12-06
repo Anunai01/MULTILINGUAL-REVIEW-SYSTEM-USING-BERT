@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>GlobalVoice !!</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Navbar -->
+  <header class="navbar">
+    <div class="logo">GlobalVoice</div>
+    <nav class="nav-links">
+      <a href="#home">Home</a>
+      <a href="#features">Features</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <button class="menu-btn" id="menuBtn">☰</button>
+  </header>
+
+  <!-- Mobile Menu -->
+  <div class="mobile-menu" id="mobileMenu">
+    <a href="#home">Home</a>
+    <a href="#features">Features</a>
+    <a href="#contact">Contact</a>
+  </div>
+
+  <!-- Hero Section -->
+  <section class="hero" id="home">
+    <div class="hero-content">
+      <h1>GlobalVoice Reviews</h1>
+      <p>
+        Tap the bellow button to check for the Review Analysis using ABSA.
+      </p>
+      <button class="primary-btn" id="alertBtn">Click Me</button>
+    </div>
+  </section>
+
+  <!-- Features Section -->
+  <section class="features" id="features">
+    <h2>Features</h2>
+    <div class="cards">
+      <div class="card">
+        <h3>Voice Review</h3>
+        <p>Lightweight frontend with clean HTML, CSS, and JS.</p>
+      </div>
+      <div class="card">
+        <h3>AI Summary Generator</h3>
+        <p>Summarizes thousands of reviews into short pros/cons.</p>
+      </div>
+      <div class="card">
+        <h3>Image & Video Review Upload</h3>
+        <p>Users add photos or short videos.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section class="contact" id="contact">
+    <h2>Contact Us</h2>
+    <form id="contactForm">
+      <input type="text" id="name" placeholder="Your Name" required />
+      <input type="email" id="email" placeholder="Your Email" required />
+      <textarea id="message" placeholder="Your Message" required></textarea>
+      <button type="submit" class="primary-btn">Send</button>
+    </form>
+    <p class="form-status" id="formStatus"></p>
+  </section>
+
+  <footer class="footer">
+    <p>© 2025 GlobalVoice. All rights reserved.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
